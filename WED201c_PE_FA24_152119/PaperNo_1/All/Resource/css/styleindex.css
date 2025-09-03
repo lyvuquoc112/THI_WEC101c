@@ -1,0 +1,201 @@
+.header {
+    padding-bottom: 10px;
+    margin-top: 10px;
+}
+
+.row {
+    margin-right: 0px;
+}
+
+.logo img {
+    width: 15%;
+    margin-left: 2%;
+    height: 72px;
+}
+
+.Search {
+    margin-top: 15px;
+}
+
+.right-search h3 {
+    margin-left: 15%;
+}
+
+
+.alibaba ul {
+    margin-left: 30%;
+}
+
+.part1-left {
+    margin-left: 1%;
+}
+
+.part1-left div {
+    border: 1px solid blue;
+    margin-bottom: 25px;
+    padding-bottom: 45px;
+}
+
+.part1-left h4 {
+    background-color: RGB(227, 236, 235, 01);
+    margin-top: 0px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 0px;
+    color: blue;
+}
+
+.part1-left h4 img {
+    width: 25px;
+    height: 25px;
+}
+
+.part1-left span {
+    padding: 10px;
+}
+
+.part1-left p {
+    margin-left: 3%;
+    font-size: 17px;
+}
+
+
+.part1-right {
+    padding-left: 0px;
+}
+
+.part1-right img {
+    width: 112%;
+}
+
+.first {
+    margin-top: -10px;
+}
+
+.title h2 {
+    text-align: center;
+    color: #0EC0C3;
+    box-shadow: -3px 3px 5px 1px #666;
+    width: 112%;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.part2 {
+    margin-left: 1px;
+    box-shadow: 3px 3px 5px 2px #666;
+    width: 112%;
+    margin-bottom: 20px;
+}
+
+.part2-left img {
+    width: 103%;
+    height: 380px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.title1 {
+    color: #0EC0C3;
+    margin-top: 10px;
+}
+
+.content {
+    text-align: justify;
+    font-size: 20.5px;
+}
+
+.price {
+    color: orange;
+}
+
+.book {
+    background-color: aqua;
+    color: white;
+    margin-left: 84%;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: 1%;
+}
+
+.footer {
+    background-color: #0EC0C3;
+    color: white;
+    text-align: center;
+    padding: 8px 0px;
+    margin-top: 20px;
+}
+
+.footer h5 {
+    margin-bottom: 0px;
+}
+
+@media screen and (max-width: 767.98px) {
+    .logo img {
+        width: 13%;
+        margin-left: 48%;
+        height: 88px;
+    }
+
+    .Search input {
+        padding-right: 42.5px;
+        padding-top: 30px;
+        margin-top: 50px;
+        margin-left: 2%;
+        width: 98%;
+        padding-bottom: 30px;
+    }
+
+    .right-search h3 {
+    margin-left: 33%;
+}
+    .part1-right img {
+    width: 97%;
+    margin-left: 3%;
+}
+.title h2 {
+    text-align: center;
+    color: #0EC0C3;
+    box-shadow: -3px 3px 5px 1px #666;
+    width: 97%;
+    padding: 15px;
+    margin-bottom: 20px;
+    margin-left: 3%;
+    font-size: 66px;
+}
+.part2 {
+    margin-left: 3%;
+    box-shadow: 3px 3px 5px 2px #666;
+    width: 96%;
+    margin-bottom: 20px;
+}
+    .part1-right img {
+         width: 100%;
+        margin-top: 10px;
+        margin-left: 0px;
+    }
+    .content {
+    text-align: justify;
+    font-size: 41px;
+}
+.title1 {
+    color: #0EC0C3;
+    font-size: 63px;
+}
+.price {
+    color: orange;
+    font-size: 40px;
+}
+.book {
+    background-color: aqua;
+    color: white;
+    margin-left: 40%;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: 41%;
+    margin-bottom: 30px;
+}
+
+}

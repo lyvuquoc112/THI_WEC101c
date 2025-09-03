@@ -1,0 +1,179 @@
+.container-fluid {
+    padding: 0px 0px;
+}
+
+.logo-header img {
+    margin: 10px 15px;
+    height: 85px;
+    width: 120px;
+}
+
+.search-header {
+    margin-top: 56px;
+}
+
+.content-header {
+    margin-top: 44px;
+    color: red;
+    font-style: italic;
+}
+
+.real-nav {
+    margin-left: 35%;
+}
+
+.title {
+    text-align: center;
+    color: #58B8AF;
+}
+
+.sub-title {
+    color: orange;
+    text-align: center;
+}
+
+.part2-right img {
+    width: 99%;
+    margin-left: 1%;
+}
+
+.part2-right p {
+    text-align: justify;
+    margin-left: 1%;
+    font-size: 20.5px;
+}
+
+.part2-left {
+    text-align: justify;
+    font-size: 21.5px;
+}
+
+.part2-left u {
+    text-decoration: none;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.part2-left li {
+    list-style: circle;
+    color: #58B8AF;
+    margin-left: 2%;
+}
+
+.Price {
+    color: red;
+    margin-left: 3%;
+}
+
+.product img {
+    height: 150px;
+    width: 150px;
+    margin-top: 30px;
+}
+
+.item {
+    box-shadow: 3px 3px 5px 0px #666;
+    margin: 10px 10px
+}
+
+.item img {
+    width: 100%;
+
+}
+
+.part3-real {
+    margin-bottom: 50px;
+}
+
+.part3-right {
+    box-shadow: 3px 3px 5px 0px #666;
+    margin-left: 1.8%;
+}
+
+.part3-right img {
+    width: 62%;
+    height: 470px;
+    margin-left: 20%;
+}
+
+
+.part3-right u {
+    text-decoration: none;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.part3-right li {
+    list-style: circle;
+    color: #58B8AF;
+    margin-left: 1%;
+}
+
+.footer {
+    background-color: #58B8AF;
+    text-align: center;
+    color: white;
+    padding: 10px 0px;
+}
+
+@media screen and (max-width: 767.98px) {
+    .logo-header img {
+        margin: 10px 15px;
+        height: 120px;
+        width: 145px;
+        margin-left: 43%;
+    }
+
+    .has-feedback .form-control {
+        margin-left: 19px;
+        padding-right: 42.5px;
+        width: 97%;
+        height: 47px;
+    }
+
+    .search-header {
+        margin-top: 5px;
+    }
+
+    .content-header h3 {
+        margin-top: -25px;
+        color: red;
+        font-style: italic;
+        text-align: center;
+        font-size: 26px;
+    }
+
+    .title {
+        text-align: center;
+        color: #58B8AF;
+        font-size: 64px;
+    }
+
+    .part2-right img {
+        width: 96%;
+        margin-left: 2%;
+    }
+
+    .part2-right p {
+        text-align: justify;
+        margin-left: 2%;
+        margin-right: 1%;
+        font-size: 42px;
+    }
+
+    .cha {
+        position: relative;
+    }
+
+    .con {
+        position: absolute;
+    }
+
+    .product img {
+        height: 169px;
+        width: 179px;
+        margin-top: 30px;
+        margin-left: 190%;
+        margin-top: -145px;
+    }
+}

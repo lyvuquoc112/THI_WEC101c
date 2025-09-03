@@ -1,0 +1,374 @@
+.header-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.search-bar form {
+    margin-top: 25px;
+}
+
+.search-bar form button {
+    background-color: #D57338;
+    color: white;
+    border: none;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.logo img {
+    width: 70%;
+
+}
+
+.best-sellers h1 {
+    text-align: center;
+    color: #D57338;
+}
+
+.fist-line {
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    height: 1px;
+    margin: 20px 0;
+}
+
+.body {
+    display: flex;
+}
+
+.body1 {
+    width: 51.5%;
+    display: flex;
+    margin-left: 4%;
+}
+
+.body2 {
+    width: 48.5%;
+    margin-left: 3%;
+}
+
+.body1-left {
+    width: 29.5%;
+}
+
+.body1-right {
+    width: 69.5%;
+}
+
+.body1-right img {
+    width: 100%;
+}
+
+.body1-left img {
+    width: 95%;
+    height: 215px;
+}
+
+.buttons {
+    display: flex;
+    margin-left: 33%;
+}
+
+.Cart {
+    background-color: #0C9184;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left:-15% ;
+}
+
+.Buy {
+    background-color: #0C9184;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 32px;
+    padding-left: 32px;
+    margin-left: 9px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.body2 h2 {
+    margin-top: -6px;
+    color: #55B7AE;
+}
+
+.status {
+    color: #55B7AE;
+    margin-top: -12px;
+}
+
+.body2 del {
+    color: red;
+}
+
+.line {
+    width: 90%;
+    height: 1px;
+    background-color: black;
+    margin-top: 10px;
+}
+
+.return-cotent {
+    margin-right: 22.8%;
+}
+
+
+.new-year h1 {
+    text-align: center;
+    color: #D57338;
+}
+
+.content{
+    display: flex;
+   justify-self: center;
+}
+
+.pics1{
+    width: 22%;
+    height: 650px;
+    margin-left: 1.5%;
+    border-radius: 10px;
+    background-color: none;
+    
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    border-left: 2px solid gray;
+    border-right: 2px solid gray;
+    padding-bottom: 10px;
+
+
+
+    
+    -moz-box-shadow: 3px 3px 5px 0px #666;
+
+    -webkit-box-shadow: 3px 3px 5px 0px #666;
+
+    box-shadow: 3px 3px 5px 0px #666;
+
+
+}
+
+.pics1 img {
+    width: 100%;
+    height: 400px;
+    
+}
+
+.content-pics1 h4 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.content-pics1 p {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: red; /* Tạm gán cho cả p */
+}
+.content-pics1 p del{
+    color: gray;
+    margin-right: 10px;
+    font-weight: normal; /* Nếu muốn giá cũ mảnh hơn */
+}
+.buy-now {
+    display: flex;
+    justify-content: center;
+    background-color: #0C9184;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100px;
+    margin: 10px auto;
+    margin-top: 10px;
+}
+
+.pics2{
+    width: 22%;
+    height: 650px;
+    margin-left: 3%;
+    border-radius: 10px;
+    background-color: none;
+    
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    border-left: 2px solid gray;
+    border-right: 2px solid gray;
+    padding-bottom: 10px;
+
+    
+    -moz-box-shadow: 3px 3px 5px 0px #666;
+
+    -webkit-box-shadow: 3px 3px 5px 0px #666;
+
+    box-shadow: 3px 3px 5px 0px #666;
+
+}
+
+.content-pics2 h4 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.pics2 img {
+    width: 100%;
+    height: 400px;
+    
+}
+
+.content-pics2 p {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: red; /* Tạm gán cho cả p */
+}
+.content-pics2 p del{
+    color: gray;
+    margin-right: 10px;
+    font-weight: normal; /* Nếu muốn giá cũ mảnh hơn */
+}
+
+.buy-now1 {
+     display: flex;
+    justify-content: center;
+    background-color: #0C9184;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100px;
+    margin: 10px auto;
+    margin-top: 30px;
+}
+
+.pics3{
+    width: 22%;
+    height: 650px;
+    margin-left: 3%;
+    border-radius: 10px;
+    background-color: none;
+    
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    border-left: 2px solid gray;
+    border-right: 2px solid gray;
+    padding-bottom: 10px;
+
+    
+    -moz-box-shadow: 3px 3px 5px 0px #666;
+
+    -webkit-box-shadow: 3px 3px 5px 0px #666;
+
+    box-shadow: 3px 3px 5px 0px #666;
+
+}
+
+.content-pics3 h4 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.pics3 img {
+    width: 100%;
+    height: 400px;
+    
+}
+
+.content-pics3 p {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: red; /* Tạm gán cho cả p */
+}
+.content-pics3 p del{
+    color: gray;
+    margin-right: 10px;
+    font-weight: normal; /* Nếu muốn giá cũ mảnh hơn */
+}
+
+.buy-now2 {
+   display: flex;
+    justify-content: center;
+    background-color: #0C9184;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100px;
+    margin: 10px auto;
+    margin-top: 10px;
+}
+
+.pics4{
+    width: 22%;
+    height: 650px;
+    margin-left: 3%;
+    border-radius: 10px;
+    background-color: none;
+    
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    border-left: 2px solid gray;
+    border-right: 2px solid gray;
+    padding-bottom: 10px;
+
+    
+    -moz-box-shadow: 3px 3px 5px 0px #666;
+
+    -webkit-box-shadow: 3px 3px 5px 0px #666;
+
+    box-shadow: 3px 3px 5px 0px #666;
+
+}
+
+.content-pics4 h4 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.pics4 img {
+    width: 100%;
+    height: 400px;
+    
+}
+
+.content-pics4 p {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: red; /* Tạm gán cho cả p */
+}
+.content-pics4 p del{
+    color: gray;
+    margin-right: 10px;
+    font-weight: normal; /* Nếu muốn giá cũ mảnh hơn */
+}
+
+.buy-now3 {
+   display: flex;
+    justify-content: center;
+    background-color: #0C9184;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100px;
+    margin: 10px auto;
+    margin-top: 10px;
+}
+
+.Footer {
+    margin-top:70px ;
+    background-color: #504C4B;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}

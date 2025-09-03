@@ -1,0 +1,212 @@
+.body{
+    padding: 0px;
+    margin: 0px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid blue;
+}
+
+.header-menu ul{
+    display: flex;
+    justify-content: space-around;
+    color: aqua;
+}
+.header-menu li{
+    list-style: none;
+    padding-left:12%;
+    margin: 30px 5px;
+    
+}
+.header-menu a{
+    color: aqua;
+}
+.header-logo img{
+    margin: 10px 5px;
+}
+
+.header-search{
+    margin: 30px 2%;
+}
+
+.header-search input{
+   height: 30px;
+    width: 70%;
+}
+.header-search button{
+    background-color: orange;
+    color: white;
+    height: 35.2px;
+}
+
+.part1-title{
+    text-align: center;
+    font-size: 40px;
+    color: blue;
+}
+
+.part1{
+    display: flex;
+}
+
+.part1-left{
+    width: 46%;
+    margin-left: 2%;
+    
+}
+.big-pic img{
+    width: 100%;
+}
+.small-pics{
+    display: flex;
+    
+}
+.small-pics img{
+    width: 99%;
+    height: 350px;
+}
+
+.part1-right{
+    width: 49%;
+    margin-left: 4%;
+}
+.part1-right-1 h2{
+    margin-top: 0px;
+    color: blue;
+}
+.part1-right-1 p{
+    margin-left: 1%;
+    font-size: 20px;
+}
+.part1-right-1 span{
+    color: orange;
+    font-style: italic;
+    font-weight: bold;
+}
+.part1-right-1 h3{
+    text-align: center;
+    color: orange;
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+.part1-b{
+    margin-top: 0px;
+    display: flex;
+}
+
+.part1-b-left{
+    width: 40%;
+    margin-left: 5%;
+}
+.part1-b-left img{
+    width: 100%;
+    height: 190px;
+}
+
+.part1-b-left p{
+    color: blue;
+    font-size: 23px;
+}
+
+.part1-b-right{
+    width: 40%;
+    margin-left: 10%;
+}
+.part1-b-right img{
+    width: 100%;
+    height: 190px;
+}
+
+.part1-b-right p{
+    color: blue;
+    font-size: 25px;
+}
+
+.part2-title{
+     text-align: center;
+    font-size: 40px;
+    color: blue;
+}
+.part2{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.item{
+    box-shadow: 3px 3px 5px 0px gray;
+    width: 24%;
+    margin-right: 4%;
+    height: 300px;
+}
+.item img{
+    width: 100%;
+}
+
+.item-content h3{
+    background-color: orange;
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    margin-bottom: 5px;
+    padding-top: 3px;
+}
+.cha{
+    position: relative;
+}
+.con{
+    position: absolute;
+    margin-top: -300px;
+    background-color: black;
+    color: white;
+    padding: 3px;
+}
+
+.title{
+    color: blue;
+    text-align: center;
+    font-size: 30px;
+}
+
+.part3{
+    display: flex;
+    padding: 10px;
+}
+
+.part3-left{
+    margin-left: 1%;
+    width: 55%;
+}
+
+.part3-left img{
+    width: 100%;
+    height: 550px;
+}
+
+.part3-right{
+    width: 40%;
+    margin-left: 1%;
+}
+.part3-right p{
+    font-size: 20px;
+    text-align: justify;
+}
+.first-title{
+    margin-top: 0px;
+    font-size: 28px;
+}
+.second-title{
+    font-size: 28px;
+}
+
+.footer{
+    text-align: center;
+    color: white;
+    background-color: blue;
+    padding: 10px;
+}
+.footer h5{
+    margin-bottom: 0px;
+}

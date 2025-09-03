@@ -1,0 +1,230 @@
+.content-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content-logo {
+    width: 20%;
+}
+
+.content-logo img {
+    width: 70px;
+    height: 70px;
+}
+
+.content-menu {
+    width: 60%;
+    margin-left: 13%;
+}
+
+.content-menu ul {
+    display: flex;
+    width: 100%;
+}
+
+.content-menu ul li {
+    list-style: none;
+    margin: 0 2.5%;
+    color: #07A1C7;
+}
+
+.content-menu ul li a {
+    text-decoration: none;
+    color: #07A1C7;
+    font-weight: bold;
+}
+
+.content-search {
+    width: 20%;
+    margin-top: 15px;
+}
+
+.content-search button {
+    background-color: black;
+    color: white;
+}
+
+.detail-content-first {
+    display: flex;
+}
+
+.detail-content-first-left {
+    width: 66%;
+}
+
+.detail-content-first-right {
+    width: 33%;
+}
+
+.detail-content-first-left img {
+    width: 98%;
+    height: 470px;
+}
+
+.detail-content-first-right h1 {
+    color: #07A1C7;
+    margin-top: 0px;
+}
+
+.item-detail-content {
+    display: flex;
+}
+
+.item-detail-content img {
+    width: 33%;
+    height: 95px;
+}
+
+.item-detail-content div {
+    width: 66%;
+
+    margin-left: 2%;
+    text-align: justify;
+    ;
+}
+
+.item-detail-content div p {
+    margin-top: 0px;
+}
+
+.price {
+    color: orange;
+}
+
+.content-title {
+    text-align: center;
+    margin-top: 20px;
+    color: #07A1C7;
+    margin-bottom: 20px;
+}
+
+.detail-content-second {
+    display: flex;
+}
+
+.content-left-image {
+    width: 57%;
+}
+
+.content-left-image img {
+    width: 98%;
+    height: 560px;
+}
+
+.content-right {
+    width: 43%;
+    padding-left: 20px;
+    border: 1px solid black;
+    background-color: #E8E4E3;
+}
+
+.content-right h3 {
+    text-align: center;
+    color: orange;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.content-tour{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.content-tour select{
+    margin-left:  13.5%;
+    width: 276px;
+    padding: 1px;
+}
+
+.content-tour input {
+    width: 276px;
+    padding: 1px;
+    margin-left: 10px;
+}
+
+.songuoi input {
+    margin-left: -1px;
+    width: 273px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.ngaykh input {
+    margin-left: 23px;
+    width: 273px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+.ngaykt input{
+    margin-left: 56px;
+    width: 273px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+.namekh input {
+    margin-left: 47px;
+    width: 273px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+.phone input {
+    margin-left: 72px;
+    width: 273px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+
+
+.book-tour {
+    padding: 1px;
+    border-radius: 7px;
+    background: orange;
+    width: 22%;
+    text-align: center;
+    color: white;
+    margin-left: 37%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.title-tourist-feedback h2{
+    text-align: center;
+    color: #07A1C7;
+    margin-top: 20px;
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+.detail-feedback {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.person{
+    width: 200px;
+    margin: 0px 4%;
+}
+.person img {
+    border-radius: 50%;
+}
+
+.footer {
+    background-color: #07A1C7;
+    color: white;
+
+}
+
+.content-footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 0px 10%;
+}
+
+.footer h5 {
+    text-align: center;
+    margin-bottom: 0px;
+    padding-bottom: 10px;
+}

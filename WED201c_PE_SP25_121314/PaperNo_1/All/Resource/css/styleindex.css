@@ -1,0 +1,284 @@
+.body {
+        padding: 0px;
+    margin: 0px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 0.5px solid gray;
+    margin-bottom: 30px;
+}
+
+.head-logo {
+    width: 20%;
+    margin-left: 1%;
+}
+
+.nav-bar {
+    width: 50%;
+    margin-right: 5%;
+    padding-top: 25px;
+}
+
+.nav-bar ul {
+    display: flex;
+    justify-content: center;
+
+}
+
+.nav-bar ul li {
+    list-style: none;
+}
+
+.nav-bar ul li a {
+    padding: 0px 22px;
+    font-size: 19px;
+}
+
+.search {
+    width: 20%;
+    margin-right: 1%;
+    padding-top: 30px;
+}
+
+.head-logo img {
+    width: 33%;
+}
+
+.search button {
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+
+.search input {
+    padding: 5px;
+}
+
+.part1 {
+    display: flex;
+}
+
+.part1-left {
+    margin-left: 1%;
+    width: 50%;
+}
+
+.part1-left img {
+    width: 100%;
+}
+
+.part1-right {
+    width: 50%;
+    margin-left: 2%;
+
+}
+
+.part1-right h1 {
+    margin-top: 0px;
+    color: aquamarine;
+}
+
+.part1-right-content p {
+    color: orange;
+    font-size: 26px;
+    border-bottom: 2px dotted black;
+    padding: 5px;
+}
+
+.phone {
+    padding-bottom: 2px;
+    border-bottom: 2px dotted black;
+
+}
+
+.phone img {
+    width: 3%;
+    margin-top: 1px;
+}
+
+.phone span {
+    color: blue;
+    font-size: 26px;
+    padding-bottom: 20px;
+    margin-bottom: 26px 0px;
+}
+
+.part2 h1 {
+    text-align: center;
+    color: aquamarine;
+}
+
+.real-part2 {
+    display: flex;
+}
+
+.part2-left {
+    margin-left: 1%;
+    width: 30%;
+}
+
+.part2-left img {
+    width: 100%;
+}
+
+.part2-right {
+    width: 65%;
+    margin-left: 1%;
+    padding-top: 10px;
+}
+
+.part2-right p {
+    text-align: justify;
+    font-size: 19.5px;
+}
+
+.part3 h1 {
+    text-align: center;
+    color: aquamarine;
+}
+
+.real-part3 {
+    display: flex;
+}
+
+.part3-left {
+    width: 55.5%;
+    margin: 1%;
+}
+
+.part3-left img {
+    width: 100%;
+    height: 450px;
+}
+.part3-content{
+    margin-left: 1%;
+}
+.boder {
+    margin-left: 1%;
+    border: 1px solid gray;
+    background-color: gray;
+    margin-top: 15px;
+    padding-right: 120px;
+    height: 370px;
+
+}
+
+.boder h2 {
+    text-align: center;
+    color: white;
+    width: 129%;
+    background-color: aquamarine;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    margin-top: 0px;
+}
+
+.place {
+    padding-bottom: 20px;
+}
+
+.place label {
+    padding-right: 110px;
+}
+
+.place select {
+    padding-right: 120px;
+    height: 25px;
+}
+
+
+.songuoi {
+    padding-bottom: 20px;
+}
+.songuoi input{
+    padding-right: 92px;
+    margin-left: 5%;
+    height: 25px;
+}
+
+.ngaykh{
+    padding-bottom: 20px;
+}
+.ngaykh input{
+        padding-right: 92px;
+    margin-left: 11%;
+    height: 25px;
+}
+.ngaykt {
+    padding-bottom: 20px;
+}
+.ngaykt input{
+    padding-right: 92px;
+    margin-left: 19%;
+    height: 25px;}
+.namekh {
+    padding-bottom: 20px;
+
+}
+.namekh input{
+    padding-right: 92px;
+    margin-left: 17.3%;
+    height: 25px;
+}
+.phone1 {
+    padding-bottom: 20px;
+}
+
+.phone1 input{
+    padding-right: 92px;
+    margin-left: 23%;
+    height: 25px;
+}
+
+.Book{
+    margin-left: 42%;
+    background-color: orange;
+    border-radius: 5px;
+    width: 20%;
+    height: 30px;
+    margin-top: 10px;
+    
+}
+.Book p{ 
+    text-align: center;
+    color: white;
+    margin-left: 5%;
+    padding-top: 5px;
+}
+.part3-right{
+    padding-bottom:100px ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: blue;
+    color: white;
+}

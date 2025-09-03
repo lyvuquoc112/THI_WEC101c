@@ -1,0 +1,159 @@
+.body{
+    padding: 0%;
+    margin: 0%;
+}
+
+.logo a{
+    margin-left: 43%;
+}
+
+.logo img{
+    width: 207px;
+    height: 173px;
+}
+
+.nav-bar ul{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    background-color: gray;
+    padding:15px ;
+}
+
+.nav-bar li{
+    list-style: none;
+    margin: 0px 3%;
+}
+
+.title h1{
+    text-align: center;
+    color: #00539B;
+    margin: 40px;
+    font-size: 40px;
+}
+
+.part1{
+    display: flex;
+    margin-left:4px ;
+}
+
+.part1-left{
+    width: 60%;
+    display: flex;
+    box-shadow: 0 0 10px 4px gray;
+    padding: 20px;
+}
+
+.part1-left-pics-left{
+    width: 100%;
+}
+
+.part1-left-pics-left img{
+    width: 100%;
+    height: 500px;
+}
+
+.part1-left-pics-right{
+    width: 25%;
+    border: 1px solid gray;
+    margin-left: 2%;
+}
+.part1-left-pics-right img{
+    width: 60%;
+    margin-left: 8%;
+    height: 96px;
+}
+
+
+.part1-right{
+    width: 39%;
+    border: 2px solid gray;
+    margin-left: 2%;
+}
+.part1-right h2{
+        color: orange;
+    font-size: 22px;
+    text-align: justify;
+    padding: 0px 10px;
+    margin-top: 8px;
+}
+.part1-right p{
+    border-bottom: 1px solid gray;
+    margin-left: 2%;
+    font-size: 14.5px;
+    padding-top: 13px;
+}
+
+.price{
+    color: orange;
+    font-size: 20px;
+}
+
+.part2{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.item{
+    border: 1px solid gray;
+    margin-left: 2%;
+}
+.part2 p{
+    color: orange;
+    text-align: center;
+}
+.name{
+    background-color: orange;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+.part-a{
+    display: flex;
+    margin-left: 1%;
+}
+.part-a img{
+    border-radius: 216px;
+    width: 24%;
+    height: 276px;
+}
+.part-a-content{
+    padding-top: 32px;
+    margin-left: 1%;
+}
+
+.part-a-content img{
+     width: 14%;
+    height: 90px;
+}
+
+.part-b{
+    display: flex;
+    margin-left: 1%;
+    padding-top: 30px;
+}
+
+.part-b img{
+    border-radius: 216px;
+    width: 276px;
+    height: 276px;
+}
+
+.part-b-content{
+    padding-top: 32px;
+    margin-left: 1%;
+}
+
+.part-b-content img{
+    width: 131.61px;
+    height: 90px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: #00539B;
+    color: white;
+    margin-top: 20px;
+    padding: 0px;
+}

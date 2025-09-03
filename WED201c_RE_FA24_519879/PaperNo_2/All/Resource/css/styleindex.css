@@ -1,0 +1,104 @@
+.row{
+    margin-right: 0px;
+}
+
+.head-logo img{
+    margin-left:41%;
+}
+
+.alibaba{
+    margin-left: 34%;
+}
+.title{
+    text-align: center;
+    color: #58B8AF;
+    padding-right: 0px;
+}
+
+.part1-content img{
+    width: 95%;
+    height: 350px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.part2{
+    margin-top: 35px;
+}
+
+.part2-pic img{
+    width: 100%;
+    height: 400px;
+    margin-left: 5px;
+    padding-right:20px ;
+}
+
+.part2-title{
+    margin-top: 0px ;
+}
+.part2-middle p{
+	text-align: justify;
+    font-size: 20px;
+}
+
+.price{
+    text-align: center;
+    margin-top: 160px;
+    padding-right: 0px;
+}
+
+.price h4{
+    color: orange;
+}
+
+.price p{
+    background-color: #58B8AF;
+    color: white;
+    width: 41%;
+    margin-left: 30%;
+    padding: 10px 0px;
+    
+}
+.part3{
+    margin-top: 35px;
+}
+.part3-pic img{
+    width: 100%;
+    height: 400px;
+    margin-left: 5px;
+    padding-right:20px ;
+}
+.title{
+    margin-top: 0px;
+    margin-bottom: 24px;
+}
+.part3-middle p{
+    text-align: justify;
+    font-size: 20px;
+}
+
+.bold{
+    font-weight: bold;
+}
+.part3-rigt{
+    padding-right: 0px;
+}
+.part3-rigt form{
+    margin-left: 10%;
+}
+
+.part3-rigt button{
+    background-color: orange;
+    color: white;
+    padding: 12px 13px;
+}
+
+.part3-rigt form label{
+    font-size: 18px;
+}
+.Footer{
+    background-color: #58B8AF;
+    color: white;
+    text-align: center;
+    padding: 10px 0px;
+}
